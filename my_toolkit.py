@@ -63,6 +63,17 @@ def create_report(title, scores):
     )
 
     return report
+if __name__ == "__main__":
+    # Test each function
+    test_scores = [85, 92, 78, 92, 88,100,67,95,73,76,62,81]
+
+    print(f"Average: {calculate_average(test_scores)}")
+    print(f"Max/Min: {find_max_and_min(test_scores)}")
+    print(f"Count of 85: {count_occurrences(test_scores, 85)}")
+    print(f"'racecar' palindrome: {is_palindrome('racecar')}")
+    print(f"'hello' palindrome: {is_palindrome('hello')}")
+    print()
+    print(create_report("Class Scores", test_scores))
 
 print(calculate_average(numbers))
 print(find_max_and_min(numbers))
